@@ -1,0 +1,134 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign In - Campus Services</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="auth-page">
+  <header class="auth-topbar">
+    <a class="brand" href="index.html" aria-label="Campus Services home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M3 9l9-6 9 6-9 6-9-6z"/><path d="M7 11.5V15c0 .8 2.2 2 5 2s5-1.2 5-2v-3.5"/><path d="M21 10v5"/>
+        </svg>
+      </span>
+      <span class="brand-name">Campus Services <span>University Service Management</span></span>
+    </a>
+    <div class="auth-topbar-help">Need help? <a href="#">Contact IT Support</a></div>
+  </header>
+
+  <main class="auth-wrap">
+    <div class="auth-card">
+      <section class="auth-panel" aria-label="Platform overview">
+        <div class="auth-panel-top">
+          <div class="auth-panel-badge">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z"/><path d="M9 12l2 2 4-5"/></svg>
+            Official University Platform
+          </div>
+          <h1>Manage campus service requests in one place.</h1>
+          <p>Submit requests, report campus issues, and track progress online. Campus Services connects students, staff, administrators, and service teams through a clear and reliable workflow.</p>
+
+          <div class="auth-features">
+            <div class="auth-feature">
+              <div class="auth-feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>
+              </div>
+              <div>
+                <h4>Submit requests easily</h4>
+                <p>Report maintenance, IT, and facility issues with clear details and attachments.</p>
+              </div>
+            </div>
+            <div class="auth-feature">
+              <div class="auth-feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+              </div>
+              <div>
+                <h4>Track progress in real time</h4>
+                <p>Follow each request from submission to resolution with transparent status updates.</p>
+              </div>
+            </div>
+            <div class="auth-feature">
+              <div class="auth-feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 7h18s-3 0-3-7"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg>
+              </div>
+              <div>
+                <h4>Stay informed</h4>
+                <p>Receive notifications when your request is assigned, updated, or completed.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="auth-panel-footer">
+          <span>&copy; 2026 State University</span>
+          <span>Campus Services Request Management System</span>
+        </div>
+      </section>
+
+      <section class="auth-form-side" aria-label="Sign in form">
+        <div class="auth-form-wrap">
+          <div class="auth-form-header">
+            <h2>Sign in to your account</h2>
+            <p>Enter your university credentials to access the campus services portal.</p>
+          </div>
+
+          <form class="auth-form" data-demo-form data-redirect="student-dashboard.html" data-success-message="Sign in successful. Redirecting to your dashboard..." novalidate>
+            <div class="form-group">
+              <label class="form-label" for="email">Email address <span class="req">*</span></label>
+              <div class="input-wrap">
+                <span class="input-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16v12H4z"/><path d="M22 6l-10 7L2 6"/></svg>
+                </span>
+                <input class="form-control has-icon-left" type="email" id="email" name="email" placeholder="you@university.edu" autocomplete="email" required>
+              </div>
+              <div class="form-error">Please enter your email address.</div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="password">Password <span class="req">*</span></label>
+              <div class="input-wrap password-wrap">
+                <span class="input-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 1 1 8 0v4"/></svg>
+                </span>
+                <input class="form-control has-icon-left" type="password" id="password" name="password" placeholder="Enter your password" autocomplete="current-password" required>
+                <button type="button" class="password-toggle" data-toggle-password="password" aria-label="Show password">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6z"/><circle cx="12" cy="12" r="2.7"/></svg>
+                </button>
+              </div>
+              <div class="form-error">Please enter your password.</div>
+            </div>
+
+            <div class="form-meta">
+              <label class="form-check">
+                <input type="checkbox" name="remember" id="remember">
+                <span>Remember me</span>
+              </label>
+              <a class="forgot-link" href="#">Forgot password?</a>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Sign In</button>
+
+            <div class="alert alert-success" data-form-feedback style="display:none; margin-top:16px;"></div>
+          </form>
+
+          <div class="auth-divider"><span>New to Campus Services?</span></div>
+
+          <p class="auth-alt">Don't have an account? <a href="register.html">Create an account</a></p>
+
+          <div class="auth-demo">
+            <strong>Demo access:</strong> Use any email and password to preview the student dashboard. Admin and worker dashboards are available from the project pages.
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="auth-footer">
+    For authorized university users only. By signing in, you agree to the university's acceptable use policy.
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

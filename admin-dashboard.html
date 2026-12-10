@@ -1,0 +1,322 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard - Campus Services</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="app">
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+    <aside class="sidebar" id="sidebar">
+      <a class="sidebar-brand" href="admin-dashboard.html">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-6 9 6-9 6-9-6z"/><path d="M7 11.5V15c0 .8 2.2 2 5 2s5-1.2 5-2v-3.5"/><path d="M21 10v5"/></svg></span>
+        <span class="brand-name">Campus Services <span>Administration Portal</span></span>
+      </a>
+      <nav class="sidebar-nav" aria-label="Main navigation">
+        <div class="nav-section">
+          <span class="nav-section-label">Administration</span>
+          <a class="nav-item active" href="admin-dashboard.html"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/></svg></span>Dashboard</a>
+          <a class="nav-item" href="manage-requests.html"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 11l2 2 4-4"/><path d="M20 12a8 8 0 1 1-8-8"/><path d="M7 3H4v3"/><path d="M3 3l4 4"/></svg></span>Manage Requests</a>
+          <a class="nav-item" href="manage-users.html"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>Manage Users</a>
+          <a class="nav-item" href="manage-categories.html"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg></span>Categories</a>
+        </div>
+        <div class="nav-section">
+          <span class="nav-section-label">Views</span>
+          <a class="nav-item" href="student-dashboard.html"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span>Student View</a>
+          <a class="nav-item" href="worker-dashboard.html"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.8 7.8l-6.1 6.1a2.1 2.1 0 1 1-3-3l6.1-6.1a6 6 0 0 1 7.8-7.8z"/></svg></span>Worker View</a>
+        </div>
+        <div class="nav-section">
+          <span class="nav-section-label">Account</span>
+          <a class="nav-item" href="index.html"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><path d="M10 17l5-5-5-5"/><path d="M15 12H3"/></svg></span>Sign Out</a>
+        </div>
+      </nav>
+      <div class="sidebar-footer">
+        <div class="sidebar-user">
+          <div class="avatar" style="background:#3b6fa3;">AD</div>
+          <div class="sidebar-user-info"><span class="sidebar-user-name">Admin Office</span><span class="sidebar-user-role">System Administrator</span></div>
+          <a class="logout-btn" href="index.html" aria-label="Sign out"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></svg></a>
+        </div>
+      </div>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="menu-toggle" id="menuToggle" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+          <div class="breadcrumb">
+            <span>Administration</span>
+            <span class="sep" aria-hidden="true">/</span>
+            <span class="current">Dashboard</span>
+          </div>
+        </div>
+        <div class="topbar-right">
+          <div class="topbar-search">
+            <span class="input-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></span>
+            <input class="form-control" type="text" placeholder="Search requests, users...">
+          </div>
+          <button class="icon-btn" aria-label="Notifications"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 7h18s-3 0-3-7"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg><span class="notification-dot"></span></button>
+          <div class="topbar-divider"></div>
+          <div class="topbar-profile">
+            <div class="topbar-profile-info"><span class="topbar-profile-name">Admin Office</span><span class="topbar-profile-role">Administrator</span></div>
+            <div class="avatar" style="background:#3b6fa3;">AD</div>
+          </div>
+        </div>
+      </header>
+
+      <main class="content">
+        <div class="page-header">
+          <div>
+            <h1 class="page-header-title">Administration Dashboard</h1>
+            <p class="page-header-subtitle">Overview of campus service requests, users, and operational performance.</p>
+          </div>
+          <div class="page-header-actions">
+            <a class="btn btn-outline" href="manage-requests.html">Manage Requests</a>
+            <a class="btn btn-primary" href="manage-users.html">Manage Users</a>
+          </div>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div>
+              <span class="stat-label">Total Requests</span>
+              <div class="stat-value">284</div>
+              <div class="stat-meta"><span class="up">+18</span> this week</div>
+            </div>
+            <div class="stat-icon blue" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg></div>
+          </div>
+          <div class="stat-card">
+            <div>
+              <span class="stat-label">Pending Review</span>
+              <div class="stat-value">24</div>
+              <div class="stat-meta"><span class="down">+5</span> since yesterday</div>
+            </div>
+            <div class="stat-icon amber" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+          </div>
+          <div class="stat-card">
+            <div>
+              <span class="stat-label">In Progress</span>
+              <div class="stat-value">37</div>
+              <div class="stat-meta">Across 6 service teams</div>
+            </div>
+            <div class="stat-icon blue" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.2 16.2l2.9 2.9M2 12h4M18 12h4"/></svg></div>
+          </div>
+          <div class="stat-card">
+            <div>
+              <span class="stat-label">Resolved This Month</span>
+              <div class="stat-value">198</div>
+              <div class="stat-meta"><span class="up">92%</span> resolution rate</div>
+            </div>
+            <div class="stat-icon green" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 11.1V12a10 10 0 1 1-5.9-9.1"/><path d="M9 11l3 3L22 4"/></svg></div>
+          </div>
+        </div>
+
+        <div class="section-grid">
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <h2 class="card-title">Recent Service Requests</h2>
+                <p class="card-subtitle">Latest requests submitted across the campus.</p>
+              </div>
+              <a class="link-sm" href="manage-requests.html">View all</a>
+            </div>
+            <div class="table-wrap">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th>ID</th>
+                    <th>Requester</th>
+                    <th>Subject</th>
+                    <th>Category</th>
+                    <th>Priority</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="cell-primary">#REQ-1045</td>
+                    <td><span class="cell-primary">Ahmed Hassan</span><span class="cell-secondary">Student</span></td>
+                    <td>Network outage in Computer Lab 2</td>
+                    <td>IT Support</td>
+                    <td><span class="badge badge-high"><span class="dot"></span>High</span></td>
+                    <td><span class="badge badge-pending"><span class="dot"></span>Pending</span></td>
+                    <td><a class="table-link" href="manage-requests.html">Assign</a></td>
+                  </tr>
+                  <tr>
+                    <td class="cell-primary">#REQ-1044</td>
+                    <td><span class="cell-primary">Dr. Lina Patel</span><span class="cell-secondary">Staff</span></td>
+                    <td>Broken window latch in Office 310</td>
+                    <td>Maintenance</td>
+                    <td><span class="badge badge-medium"><span class="dot"></span>Medium</span></td>
+                    <td><span class="badge badge-progress"><span class="dot"></span>In Progress</span></td>
+                    <td><a class="table-link" href="manage-requests.html">View</a></td>
+                  </tr>
+                  <tr>
+                    <td class="cell-primary">#REQ-1043</td>
+                    <td><span class="cell-primary">Maria Gomez</span><span class="cell-secondary">Student</span></td>
+                    <td>Water cooler leaking in Dorm A</td>
+                    <td>Facilities</td>
+                    <td><span class="badge badge-medium"><span class="dot"></span>Medium</span></td>
+                    <td><span class="badge badge-pending"><span class="dot"></span>Pending</span></td>
+                    <td><a class="table-link" href="manage-requests.html">Assign</a></td>
+                  </tr>
+                  <tr>
+                    <td class="cell-primary">#REQ-1042</td>
+                    <td><span class="cell-primary">Sarah Johnson</span><span class="cell-secondary">Student</span></td>
+                    <td>Projector not working in Room B-204</td>
+                    <td>IT Support</td>
+                    <td><span class="badge badge-high"><span class="dot"></span>High</span></td>
+                    <td><span class="badge badge-progress"><span class="dot"></span>In Progress</span></td>
+                    <td><a class="table-link" href="manage-requests.html">View</a></td>
+                  </tr>
+                  <tr>
+                    <td class="cell-primary">#REQ-1041</td>
+                    <td><span class="cell-primary">James Okafor</span><span class="cell-secondary">Staff</span></td>
+                    <td>Broken chair in Library study area</td>
+                    <td>Maintenance</td>
+                    <td><span class="badge badge-low"><span class="dot"></span>Low</span></td>
+                    <td><span class="badge badge-pending"><span class="dot"></span>Pending</span></td>
+                    <td><a class="table-link" href="manage-requests.html">Assign</a></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <h2 class="card-title">Requests by Category</h2>
+                <p class="card-subtitle">Distribution for the current month.</p>
+              </div>
+            </div>
+            <div class="progress-list">
+              <div class="progress-row">
+                <div class="progress-top"><span class="progress-label">IT Support</span><span class="progress-value">96</span></div>
+                <div class="progress-track"><div class="progress-fill" style="width:78%;"></div></div>
+              </div>
+              <div class="progress-row">
+                <div class="progress-top"><span class="progress-label">Maintenance</span><span class="progress-value">68</span></div>
+                <div class="progress-track"><div class="progress-fill green" style="width:55%;"></div></div>
+              </div>
+              <div class="progress-row">
+                <div class="progress-top"><span class="progress-label">Facilities</span><span class="progress-value">54</span></div>
+                <div class="progress-track"><div class="progress-fill amber" style="width:44%;"></div></div>
+              </div>
+              <div class="progress-row">
+                <div class="progress-top"><span class="progress-label">Electrical</span><span class="progress-value">31</span></div>
+                <div class="progress-track"><div class="progress-fill red" style="width:25%;"></div></div>
+              </div>
+              <div class="progress-row">
+                <div class="progress-top"><span class="progress-label">Administrative</span><span class="progress-value">35</span></div>
+                <div class="progress-track"><div class="progress-fill slate" style="width:28%;"></div></div>
+              </div>
+            </div>
+            <div class="card-footer" style="display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap;">
+              <span class="small muted">Total: 284 requests</span>
+              <a class="link-sm" href="manage-categories.html">Manage categories</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="section-grid equal">
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <h2 class="card-title">Weekly Request Volume</h2>
+                <p class="card-subtitle">New vs. resolved requests (last 6 weeks).</p>
+              </div>
+            </div>
+            <div class="chart-area">
+              <div class="chart-bars" aria-label="Bar chart showing weekly request volume">
+                <div class="chart-col">
+                  <div class="chart-bar-pair"><div class="chart-bar blue" style="height:52%;"></div><div class="chart-bar teal" style="height:45%;"></div></div>
+                  <span class="chart-label">Nov 1</span>
+                </div>
+                <div class="chart-col">
+                  <div class="chart-bar-pair"><div class="chart-bar blue" style="height:64%;"></div><div class="chart-bar teal" style="height:58%;"></div></div>
+                  <span class="chart-label">Nov 8</span>
+                </div>
+                <div class="chart-col">
+                  <div class="chart-bar-pair"><div class="chart-bar blue" style="height:48%;"></div><div class="chart-bar teal" style="height:50%;"></div></div>
+                  <span class="chart-label">Nov 15</span>
+                </div>
+                <div class="chart-col">
+                  <div class="chart-bar-pair"><div class="chart-bar blue" style="height:72%;"></div><div class="chart-bar teal" style="height:62%;"></div></div>
+                  <span class="chart-label">Nov 22</span>
+                </div>
+                <div class="chart-col">
+                  <div class="chart-bar-pair"><div class="chart-bar blue" style="height:84%;"></div><div class="chart-bar teal" style="height:74%;"></div></div>
+                  <span class="chart-label">Nov 29</span>
+                </div>
+                <div class="chart-col">
+                  <div class="chart-bar-pair"><div class="chart-bar blue" style="height:68%;"></div><div class="chart-bar teal" style="height:60%;"></div></div>
+                  <span class="chart-label">Dec 6</span>
+                </div>
+              </div>
+              <div class="chart-legend">
+                <span class="legend-item"><span class="legend-dot blue"></span>New requests</span>
+                <span class="legend-item"><span class="legend-dot teal"></span>Resolved</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <h2 class="card-title">Service Team Workload</h2>
+                <p class="card-subtitle">Active assignments by team.</p>
+              </div>
+            </div>
+            <div class="simple-list">
+              <div class="simple-item">
+                <div class="simple-item-left">
+                  <div class="avatar sm light">IT</div>
+                  <div>
+                    <div class="simple-item-title">IT Support Team</div>
+                    <span class="simple-item-sub">4 technicians</span>
+                  </div>
+                </div>
+                <div class="simple-item-right"><span class="badge badge-progress"><span class="dot"></span>14 active</span></div>
+              </div>
+              <div class="simple-item">
+                <div class="simple-item-left">
+                  <div class="avatar sm light" style="background:#eaf5ef;color:#1f8559;">MT</div>
+                  <div>
+                    <div class="simple-item-title">Maintenance Team</div>
+                    <span class="simple-item-sub">6 technicians</span>
+                  </div>
+                </div>
+                <div class="simple-item-right"><span class="badge badge-progress"><span class="dot"></span>11 active</span></div>
+              </div>
+              <div class="simple-item">
+                <div class="simple-item-left">
+                  <div class="avatar sm light" style="background:#fbf2de;color:#b07a10;">FC</div>
+                  <div>
+                    <div class="simple-item-title">Facilities Team</div>
+                    <span class="simple-item-sub">3 technicians</span>
+                  </div>
+                </div>
+                <div class="simple-item-right"><span class="badge badge-pending"><span class="dot"></span>7 active</span></div>
+              </div>
+              <div class="simple-item">
+                <div class="simple-item-left">
+                  <div class="avatar sm light" style="background:#f3f0fa;color:#6a5aa8;">EL</div>
+                  <div>
+                    <div class="simple-item-title">Electrical Team</div>
+                    <span class="simple-item-sub">2 technicians</span>
+                  </div>
+                </div>
+                <div class="simple-item-right"><span class="badge badge-closed"><span class="dot"></span>5 active</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+  <script src="js/app.js"></script>
+</body>
+</html>
