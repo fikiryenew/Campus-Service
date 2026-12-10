@@ -1,0 +1,239 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Submit Service Request - Campus Services</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="app">
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+    <aside class="sidebar" id="sidebar">
+      <a class="sidebar-brand" href="student-dashboard.html">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-6 9 6-9 6-9-6z"/><path d="M7 11.5V15c0 .8 2.2 2 5 2s5-1.2 5-2v-3.5"/><path d="M21 10v5"/></svg></span>
+        <span class="brand-name">Campus Services <span>Service Management</span></span>
+      </a>
+      <nav class="sidebar-nav" aria-label="Main navigation">
+        <div class="nav-section">
+          <span class="nav-section-label">Main</span>
+          <a class="nav-item" href="student-dashboard.html"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/></svg></span>Dashboard</a>
+          <a class="nav-item active" href="submit-request.html"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v8"/><path d="M8 12h8"/></svg></span>Submit Request</a>
+          <a class="nav-item" href="my-requests.html"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/></svg></span>My Requests</a>
+          <a class="nav-item" href="notifications.html"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 7h18s-3 0-3-7"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg></span>Notifications <span class="nav-badge">3</span></a>
+        </div>
+        <div class="nav-section">
+          <span class="nav-section-label">Account</span>
+          <a class="nav-item" href="index.html"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><path d="M10 17l5-5-5-5"/><path d="M15 12H3"/></svg></span>Sign Out</a>
+        </div>
+      </nav>
+      <div class="sidebar-footer">
+        <div class="sidebar-user">
+          <div class="avatar">SJ</div>
+          <div class="sidebar-user-info"><span class="sidebar-user-name">Sarah Johnson</span><span class="sidebar-user-role">Student &bull; Computer Science</span></div>
+          <a class="logout-btn" href="index.html" aria-label="Sign out"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></svg></a>
+        </div>
+      </div>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="menu-toggle" id="menuToggle" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+          <div class="breadcrumb">
+            <a href="student-dashboard.html">Dashboard</a>
+            <span class="sep" aria-hidden="true">/</span>
+            <span class="current">Submit Request</span>
+          </div>
+        </div>
+        <div class="topbar-right">
+          <a class="icon-btn" href="notifications.html" aria-label="Notifications"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 7h18s-3 0-3-7"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg><span class="notification-dot"></span></a>
+          <div class="topbar-divider"></div>
+          <div class="topbar-profile">
+            <div class="topbar-profile-info"><span class="topbar-profile-name">Sarah Johnson</span><span class="topbar-profile-role">Student</span></div>
+            <div class="avatar">SJ</div>
+          </div>
+        </div>
+      </header>
+
+      <main class="content">
+        <div class="page-header">
+          <div>
+            <h1 class="page-header-title">Submit a Service Request</h1>
+            <p class="page-header-subtitle">Provide the details below so the appropriate team can assist you.</p>
+          </div>
+        </div>
+
+        <div class="content-grid">
+          <div class="card form-card">
+            <div class="card-header">
+              <div>
+                <h2 class="card-title">Request Details</h2>
+                <p class="card-subtitle">Fields marked with <span style="color:#d45a5a">*</span> are required.</p>
+              </div>
+            </div>
+            <div class="card-body">
+              <form data-demo-form data-success-message="Your request has been submitted successfully. A confirmation notification will be sent shortly." novalidate>
+                <div class="form-section">
+                  <h3 class="form-section-title">Request Information</h3>
+                  <p class="form-section-desc">Describe the issue or service you need.</p>
+
+                  <div class="form-row">
+                    <div class="form-group">
+                      <label class="form-label" for="category">Service Category <span class="req">*</span></label>
+                      <select class="form-control" id="category" name="category" required>
+                        <option value="">Select a category</option>
+                        <option>IT Support</option>
+                        <option>Maintenance</option>
+                        <option>Facilities</option>
+                        <option>Electrical</option>
+                        <option>Plumbing</option>
+                        <option>Cleaning</option>
+                        <option>Administrative</option>
+                        <option>Other</option>
+                      </select>
+                      <div class="form-error">Please select a service category.</div>
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="priority">Priority <span class="req">*</span></label>
+                      <select class="form-control" id="priority" name="priority" required>
+                        <option value="">Select priority</option>
+                        <option value="low">Low - Minor issue</option>
+                        <option value="medium">Medium - Affects work</option>
+                        <option value="high">High - Urgent attention needed</option>
+                      </select>
+                      <div class="form-error">Please select a priority level.</div>
+                    </div>
+                  </div>
+
+                  <div class="form-group">
+                    <label class="form-label" for="subject">Subject <span class="req">*</span></label>
+                    <input class="form-control" type="text" id="subject" name="subject" placeholder="Brief summary of the issue (e.g., Projector not working in Room B-204)" required>
+                    <div class="form-error">Please enter a subject for your request.</div>
+                  </div>
+
+                  <div class="form-group">
+                    <label class="form-label" for="description">Description <span class="req">*</span></label>
+                    <textarea class="form-control" id="description" name="description" rows="5" placeholder="Describe the issue in detail. Include what happened, when it started, and any other relevant information." required></textarea>
+                    <div class="form-hint">Provide enough detail to help the service team understand and resolve the issue quickly.</div>
+                    <div class="form-error">Please provide a description of the issue.</div>
+                  </div>
+                </div>
+
+                <div class="form-section">
+                  <h3 class="form-section-title">Location &amp; Contact</h3>
+                  <p class="form-section-desc">Help us locate the issue and reach you if needed.</p>
+
+                  <div class="form-row">
+                    <div class="form-group">
+                      <label class="form-label" for="building">Building <span class="req">*</span></label>
+                      <select class="form-control" id="building" name="building" required>
+                        <option value="">Select building</option>
+                        <option>Engineering Building (Block A)</option>
+                        <option>Science Building (Block B)</option>
+                        <option>Main Library</option>
+                        <option>Student Center</option>
+                        <option>Dormitory A</option>
+                        <option>Dormitory B</option>
+                        <option>Dormitory C</option>
+                        <option>Administration Building</option>
+                        <option>Sports Complex</option>
+                      </select>
+                      <div class="form-error">Please select a building.</div>
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="room">Room / Location <span class="req">*</span></label>
+                      <input class="form-control" type="text" id="room" name="room" placeholder="e.g., Room B-204, 2nd Floor" required>
+                      <div class="form-error">Please specify the room or location.</div>
+                    </div>
+                  </div>
+
+                  <div class="form-row">
+                    <div class="form-group">
+                      <label class="form-label" for="contactPhone">Contact Phone (optional)</label>
+                      <input class="form-control" type="tel" id="contactPhone" name="contactPhone" placeholder="e.g., +1 (555) 210-8891">
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="preferredTime">Preferred Contact Time (optional)</label>
+                      <select class="form-control" id="preferredTime" name="preferredTime">
+                        <option value="">Any time</option>
+                        <option>Morning (8:00 AM - 12:00 PM)</option>
+                        <option>Afternoon (12:00 PM - 4:00 PM)</option>
+                        <option>Evening (4:00 PM - 6:00 PM)</option>
+                      </select>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="form-section" style="margin-bottom:0; padding-bottom:0; border-bottom:none;">
+                  <h3 class="form-section-title">Attachment (optional)</h3>
+                  <p class="form-section-desc">Upload a photo or document to help explain the issue.</p>
+                  <label class="file-upload" for="attachment">
+                    <div class="file-upload-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M17 8l-5-5-5 5"/><path d="M12 3v12"/></svg></div>
+                    <p><strong>Click to upload</strong> or drag and drop</p>
+                    <span>PNG, JPG, or PDF (max. 5MB)</span>
+                    <input type="file" id="attachment" name="attachment" accept=".png,.jpg,.jpeg,.pdf">
+                  </label>
+                </div>
+
+                <div class="form-actions">
+                  <a class="btn btn-outline" href="student-dashboard.html">Cancel</a>
+                  <button type="submit" class="btn btn-primary">Submit Request</button>
+                </div>
+
+                <div class="alert alert-success" data-form-feedback style="display:none; margin-top:18px;"></div>
+              </form>
+            </div>
+          </div>
+
+          <div class="stack">
+            <div class="card">
+              <div class="card-header">
+                <div>
+                  <h2 class="card-title">Submission Tips</h2>
+                  <p class="card-subtitle">Help us resolve your request faster.</p>
+                </div>
+              </div>
+              <div class="info-panel">
+                <div class="info-tip">
+                  <div class="info-tip-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+                  <div><h4>Be specific</h4><p>Include the exact location, room number, and a clear description of the problem.</p></div>
+                </div>
+                <div class="info-tip">
+                  <div class="info-tip-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M10.3 3.9l-7.4 12.8A2 2 0 0 0 4.6 20h14.8a2 2 0 0 0 1.7-3.3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4"/><path d="M12 16h.01"/></svg></div>
+                  <div><h4>Choose the right priority</h4><p>Use "High" only for urgent issues that affect safety or prevent important work.</p></div>
+                </div>
+                <div class="info-tip">
+                  <div class="info-tip-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg></div>
+                  <div><h4>Add a photo when possible</h4><p>A photo of the issue can help the service team prepare before arriving.</p></div>
+                </div>
+                <div class="info-tip">
+                  <div class="info-tip-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 7h18s-3 0-3-7"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg></div>
+                  <div><h4>Track your request</h4><p>After submission, you can track progress and receive updates on the My Requests page.</p></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-header">
+                <div>
+                  <h2 class="card-title">Need Immediate Help?</h2>
+                  <p class="card-subtitle">For emergencies, contact support directly.</p>
+                </div>
+              </div>
+              <div class="contact-block">
+                <h4>Campus Support Center</h4>
+                <p>For urgent safety or facility emergencies, please call the support line directly.</p>
+                <div class="contact-line"><strong>Phone:</strong> +1 (555) 400-2100</div>
+                <div class="contact-line"><strong>Email:</strong> support@university.edu</div>
+                <div class="contact-line"><strong>Hours:</strong> Mon - Fri, 8:00 AM - 6:00 PM</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+  <script src="js/app.js"></script>
+</body>
+</html>

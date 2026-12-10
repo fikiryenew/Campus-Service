@@ -1,0 +1,267 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Dashboard - Campus Services</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="app">
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+    <aside class="sidebar" id="sidebar">
+      <a class="sidebar-brand" href="student-dashboard.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-6 9 6-9 6-9-6z"/><path d="M7 11.5V15c0 .8 2.2 2 5 2s5-1.2 5-2v-3.5"/><path d="M21 10v5"/></svg>
+        </span>
+        <span class="brand-name">Campus Services <span>Service Management</span></span>
+      </a>
+      <nav class="sidebar-nav" aria-label="Main navigation">
+        <div class="nav-section">
+          <span class="nav-section-label">Main</span>
+          <a class="nav-item active" href="student-dashboard.html"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/></svg></span>Dashboard</a>
+          <a class="nav-item" href="submit-request.html"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v8"/><path d="M8 12h8"/></svg></span>Submit Request</a>
+          <a class="nav-item" href="my-requests.html"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/></svg></span>My Requests</a>
+          <a class="nav-item" href="notifications.html"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 7h18s-3 0-3-7"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg></span>Notifications <span class="nav-badge">3</span></a>
+        </div>
+        <div class="nav-section">
+          <span class="nav-section-label">Account</span>
+          <a class="nav-item" href="index.html"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><path d="M10 17l5-5-5-5"/><path d="M15 12H3"/></svg></span>Sign Out</a>
+        </div>
+      </nav>
+      <div class="sidebar-footer">
+        <div class="sidebar-user">
+          <div class="avatar">SJ</div>
+          <div class="sidebar-user-info">
+            <span class="sidebar-user-name">Sarah Johnson</span>
+            <span class="sidebar-user-role">Student &bull; Computer Science</span>
+          </div>
+          <a class="logout-btn" href="index.html" aria-label="Sign out">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></svg>
+          </a>
+        </div>
+      </div>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+          <div class="breadcrumb">
+            <span>Home</span>
+            <span class="sep" aria-hidden="true">/</span>
+            <span class="current">Dashboard</span>
+          </div>
+        </div>
+        <div class="topbar-right">
+          <div class="topbar-search">
+            <span class="input-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></span>
+            <input class="form-control" type="text" placeholder="Search requests...">
+          </div>
+          <a class="icon-btn" href="notifications.html" aria-label="Notifications">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 7h18s-3 0-3-7"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg>
+            <span class="notification-dot"></span>
+          </a>
+          <div class="topbar-divider"></div>
+          <div class="topbar-profile">
+            <div class="topbar-profile-info">
+              <span class="topbar-profile-name">Sarah Johnson</span>
+              <span class="topbar-profile-role">Student</span>
+            </div>
+            <div class="avatar">SJ</div>
+          </div>
+        </div>
+      </header>
+
+      <main class="content">
+        <div class="page-header">
+          <div>
+            <h1 class="page-header-title">Welcome back, Sarah</h1>
+            <p class="page-header-subtitle">Here is an overview of your service requests and recent updates.</p>
+          </div>
+          <div class="page-header-actions">
+            <a class="btn btn-primary" href="submit-request.html">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+              New Request
+            </a>
+          </div>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div>
+              <span class="stat-label">Total Requests</span>
+              <div class="stat-value">12</div>
+              <div class="stat-meta"><span class="up">+2</span> this month</div>
+            </div>
+            <div class="stat-icon blue" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/></svg></div>
+          </div>
+          <div class="stat-card">
+            <div>
+              <span class="stat-label">Pending</span>
+              <div class="stat-value">3</div>
+              <div class="stat-meta">Awaiting review</div>
+            </div>
+            <div class="stat-icon amber" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+          </div>
+          <div class="stat-card">
+            <div>
+              <span class="stat-label">In Progress</span>
+              <div class="stat-value">2</div>
+              <div class="stat-meta">Being handled</div>
+            </div>
+            <div class="stat-icon blue" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4"/><path d="M12 18v4"/><path d="M4.9 4.9l2.8 2.8"/><path d="M16.2 16.2l2.9 2.9"/><path d="M2 12h4"/><path d="M18 12h4"/><path d="M4.9 19.1l2.8-2.9"/><path d="M16.2 7.8l2.9-2.9"/></svg></div>
+          </div>
+          <div class="stat-card">
+            <div>
+              <span class="stat-label">Resolved</span>
+              <div class="stat-value">7</div>
+              <div class="stat-meta"><span class="up">+1</span> this week</div>
+            </div>
+            <div class="stat-icon green" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.1V12a10 10 0 1 1-5.9-9.1"/><path d="M9 11l3 3L22 4"/></svg></div>
+          </div>
+        </div>
+
+        <div class="section-grid">
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <h2 class="card-title">Recent Requests</h2>
+                <p class="card-subtitle">Your latest submitted service requests.</p>
+              </div>
+              <a class="link-sm" href="my-requests.html">View all</a>
+            </div>
+            <div class="table-wrap">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th>Request ID</th>
+                    <th>Subject</th>
+                    <th>Category</th>
+                    <th>Date</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="cell-primary">#REQ-1042</td>
+                    <td>Projector not working in Room B-204</td>
+                    <td>IT Support</td>
+                    <td>Dec 7, 2026</td>
+                    <td><span class="badge badge-progress"><span class="dot"></span>In Progress</span></td>
+                    <td><a class="table-link" href="request-details.html">View</a></td>
+                  </tr>
+                  <tr>
+                    <td class="cell-primary">#REQ-1041</td>
+                    <td>Broken chair in Library study area</td>
+                    <td>Maintenance</td>
+                    <td>Dec 6, 2026</td>
+                    <td><span class="badge badge-pending"><span class="dot"></span>Pending</span></td>
+                    <td><a class="table-link" href="request-details.html">View</a></td>
+                  </tr>
+                  <tr>
+                    <td class="cell-primary">#REQ-1039</td>
+                    <td>Wi-Fi connectivity issue in Dorm C</td>
+                    <td>IT Support</td>
+                    <td>Dec 5, 2026</td>
+                    <td><span class="badge badge-resolved"><span class="dot"></span>Resolved</span></td>
+                    <td><a class="table-link" href="request-details.html">View</a></td>
+                  </tr>
+                  <tr>
+                    <td class="cell-primary">#REQ-1037</td>
+                    <td>Air conditioning not cooling - Lab 3</td>
+                    <td>Facilities</td>
+                    <td>Dec 3, 2026</td>
+                    <td><span class="badge badge-pending"><span class="dot"></span>Pending</span></td>
+                    <td><a class="table-link" href="request-details.html">View</a></td>
+                  </tr>
+                  <tr>
+                    <td class="cell-primary">#REQ-1035</td>
+                    <td>Student ID card printing issue</td>
+                    <td>Administrative</td>
+                    <td>Dec 1, 2026</td>
+                    <td><span class="badge badge-closed"><span class="dot"></span>Closed</span></td>
+                    <td><a class="table-link" href="request-details.html">View</a></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="stack">
+            <div class="card">
+              <div class="card-header">
+                <div>
+                  <h2 class="card-title">Recent Activity</h2>
+                  <p class="card-subtitle">Updates on your requests.</p>
+                </div>
+              </div>
+              <div class="activity-list">
+                <div class="activity-item">
+                  <div class="activity-icon blue" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.2 16.2l2.9 2.9M2 12h4M18 12h4"/></svg></div>
+                  <div class="activity-body">
+                    <p class="activity-text"><strong>REQ-1042</strong> status changed to <strong>In Progress</strong>.</p>
+                    <span class="activity-time">Today, 10:24 AM</span>
+                  </div>
+                </div>
+                <div class="activity-item">
+                  <div class="activity-icon green" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 6L9 17l-5-5"/></svg></div>
+                  <div class="activity-body">
+                    <p class="activity-text"><strong>REQ-1039</strong> was marked as <strong>Resolved</strong>.</p>
+                    <span class="activity-time">Yesterday, 3:40 PM</span>
+                  </div>
+                </div>
+                <div class="activity-item">
+                  <div class="activity-icon amber" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+                  <div class="activity-body">
+                    <p class="activity-text">New comment added to <strong>REQ-1042</strong>.</p>
+                    <span class="activity-time">Yesterday, 11:15 AM</span>
+                  </div>
+                </div>
+                <div class="activity-item">
+                  <div class="activity-icon slate" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg></div>
+                  <div class="activity-body">
+                    <p class="activity-text">You submitted <strong>REQ-1041</strong> for maintenance.</p>
+                    <span class="activity-time">Dec 6, 2026</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-header">
+                <div>
+                  <h2 class="card-title">Quick Actions</h2>
+                  <p class="card-subtitle">Common tasks.</p>
+                </div>
+              </div>
+              <div class="quick-actions">
+                <a class="quick-action" href="submit-request.html">
+                  <span class="quick-action-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>
+                  Submit Request
+                </a>
+                <a class="quick-action" href="my-requests.html">
+                  <span class="quick-action-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg></span>
+                  My Requests
+                </a>
+                <a class="quick-action" href="request-details.html">
+                  <span class="quick-action-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></span>
+                  Track Request
+                </a>
+                <a class="quick-action" href="notifications.html">
+                  <span class="quick-action-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 7h18s-3 0-3-7"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg></span>
+                  Notifications
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+  <script src="js/app.js"></script>
+</body>
+</html>

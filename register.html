@@ -1,0 +1,184 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Account - Campus Services</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="auth-page">
+  <header class="auth-topbar">
+    <a class="brand" href="index.html" aria-label="Campus Services home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M3 9l9-6 9 6-9 6-9-6z"/><path d="M7 11.5V15c0 .8 2.2 2 5 2s5-1.2 5-2v-3.5"/><path d="M21 10v5"/>
+        </svg>
+      </span>
+      <span class="brand-name">Campus Services <span>University Service Management</span></span>
+    </a>
+    <div class="auth-topbar-help">Already registered? <a href="index.html">Sign in</a></div>
+  </header>
+
+  <main class="auth-wrap">
+    <div class="auth-card">
+      <section class="auth-panel" aria-label="Platform overview">
+        <div class="auth-panel-top">
+          <div class="auth-panel-badge">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="8.5" cy="7" r="3.5"/><path d="M20 8v6"/><path d="M23 11h-6"/></svg>
+            Create Your Account
+          </div>
+          <h1>Join the campus services portal.</h1>
+          <p>Create an account to submit service requests, report campus issues, and track their progress from one convenient platform.</p>
+
+          <div class="auth-features">
+            <div class="auth-feature">
+              <div class="auth-feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+              </div>
+              <div>
+                <h4>For students and staff</h4>
+                <p>One account gives you access to request submission, tracking, and notifications.</p>
+              </div>
+            </div>
+            <div class="auth-feature">
+              <div class="auth-feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l2 2 4-4"/><path d="M20 12a8 8 0 1 1-8-8"/></svg>
+              </div>
+              <div>
+                <h4>Simple request process</h4>
+                <p>Choose a service category, describe the issue, and submit it in minutes.</p>
+              </div>
+            </div>
+            <div class="auth-feature">
+              <div class="auth-feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-3 8-10V7l-8-4-8 4v5c0 7 8 10 8 10z"/></svg>
+              </div>
+              <div>
+                <h4>Secure and reliable</h4>
+                <p>Your account keeps your requests organized and your information protected.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="auth-panel-footer">
+          <span>&copy; 2026 State University</span>
+          <span>Campus Services Request Management System</span>
+        </div>
+      </section>
+
+      <section class="auth-form-side" aria-label="Registration form">
+        <div class="auth-form-wrap">
+          <div class="auth-form-header">
+            <h2>Create an account</h2>
+            <p>Fill in your details to register for the campus services portal.</p>
+          </div>
+
+          <form class="auth-form" data-demo-form data-redirect="student-dashboard.html" data-success-message="Account created successfully. Redirecting to your dashboard..." novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="fullName">Full name <span class="req">*</span></label>
+                <input class="form-control" type="text" id="fullName" name="fullName" placeholder="e.g. Sarah Johnson" required>
+                <div class="form-error">Please enter your full name.</div>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="universityId">University ID <span class="req">*</span></label>
+                <input class="form-control" type="text" id="universityId" name="universityId" placeholder="e.g. STU-2024-1042" required>
+                <div class="form-error">Please enter your university ID.</div>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="email">University email address <span class="req">*</span></label>
+              <div class="input-wrap">
+                <span class="input-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16v12H4z"/><path d="M22 6l-10 7L2 6"/></svg>
+                </span>
+                <input class="form-control has-icon-left" type="email" id="email" name="email" placeholder="you@university.edu" autocomplete="email" required>
+              </div>
+              <div class="form-error">Please enter a valid university email address.</div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="role">Role <span class="req">*</span></label>
+                <select class="form-control" id="role" name="role" required>
+                  <option value="">Select your role</option>
+                  <option value="student">Student</option>
+                  <option value="staff">Staff</option>
+                </select>
+                <div class="form-error">Please select your role.</div>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="department">Department <span class="req">*</span></label>
+                <select class="form-control" id="department" name="department" required>
+                  <option value="">Select department</option>
+                  <option value="computer-science">Computer Science</option>
+                  <option value="engineering">Engineering</option>
+                  <option value="business">Business Administration</option>
+                  <option value="arts">Arts &amp; Humanities</option>
+                  <option value="science">Natural Sciences</option>
+                  <option value="library">Library Services</option>
+                  <option value="facilities">Facilities Management</option>
+                </select>
+                <div class="form-error">Please select a department.</div>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="password">Password <span class="req">*</span></label>
+                <div class="input-wrap password-wrap">
+                  <span class="input-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 1 1 8 0v4"/></svg>
+                  </span>
+                  <input class="form-control has-icon-left" type="password" id="password" name="password" placeholder="Create a password" autocomplete="new-password" required>
+                  <button type="button" class="password-toggle" data-toggle-password="password" aria-label="Show password">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6z"/><circle cx="12" cy="12" r="2.7"/></svg>
+                  </button>
+                </div>
+                <div class="form-error">Please create a password.</div>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="confirmPassword">Confirm password <span class="req">*</span></label>
+                <div class="input-wrap password-wrap">
+                  <span class="input-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 1 1 8 0v4"/></svg>
+                  </span>
+                  <input class="form-control has-icon-left" type="password" id="confirmPassword" name="confirmPassword" placeholder="Confirm your password" autocomplete="new-password" required>
+                  <button type="button" class="password-toggle" data-toggle-password="confirmPassword" aria-label="Show password">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6z"/><circle cx="12" cy="12" r="2.7"/></svg>
+                  </button>
+                </div>
+                <div class="form-error">Please confirm your password.</div>
+              </div>
+            </div>
+
+            <div class="form-group" style="margin-bottom: 10px;">
+              <label class="form-check">
+                <input type="checkbox" id="terms" name="terms" required>
+                <span>I agree to the university's <a href="#">acceptable use policy</a> and <a href="#">privacy notice</a>.</span>
+              </label>
+              <div class="form-error">You must agree before creating an account.</div>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Create Account</button>
+
+            <div class="alert alert-success" data-form-feedback style="display:none; margin-top:16px;"></div>
+          </form>
+
+          <div class="auth-divider"><span>Already have an account?</span></div>
+
+          <p class="auth-alt">Return to <a href="index.html">sign in</a></p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="auth-footer">
+    For authorized university users only. Registration is subject to verification by the university administration.
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

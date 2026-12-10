@@ -1,0 +1,215 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manage Categories - Campus Services</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="app">
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+    <aside class="sidebar" id="sidebar">
+      <a class="sidebar-brand" href="admin-dashboard.html">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-6 9 6-9 6-9-6z"/><path d="M7 11.5V15c0 .8 2.2 2 5 2s5-1.2 5-2v-3.5"/><path d="M21 10v5"/></svg></span>
+        <span class="brand-name">Campus Services <span>Administration Portal</span></span>
+      </a>
+      <nav class="sidebar-nav" aria-label="Main navigation">
+        <div class="nav-section">
+          <span class="nav-section-label">Administration</span>
+          <a class="nav-item" href="admin-dashboard.html"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/></svg></span>Dashboard</a>
+          <a class="nav-item" href="manage-requests.html"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 11l2 2 4-4"/><path d="M20 12a8 8 0 1 1-8-8"/></svg></span>Manage Requests</a>
+          <a class="nav-item" href="manage-users.html"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg></span>Manage Users</a>
+          <a class="nav-item active" href="manage-categories.html"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg></span>Categories</a>
+        </div>
+        <div class="nav-section">
+          <span class="nav-section-label">Views</span>
+          <a class="nav-item" href="student-dashboard.html"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span>Student View</a>
+          <a class="nav-item" href="worker-dashboard.html"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.8 7.8l-6.1 6.1a2.1 2.1 0 1 1-3-3l6.1-6.1a6 6 0 0 1 7.8-7.8z"/></svg></span>Worker View</a>
+        </div>
+        <div class="nav-section">
+          <span class="nav-section-label">Account</span>
+          <a class="nav-item" href="index.html"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><path d="M10 17l5-5-5-5"/><path d="M15 12H3"/></svg></span>Sign Out</a>
+        </div>
+      </nav>
+      <div class="sidebar-footer">
+        <div class="sidebar-user">
+          <div class="avatar" style="background:#3b6fa3;">AD</div>
+          <div class="sidebar-user-info"><span class="sidebar-user-name">Admin Office</span><span class="sidebar-user-role">System Administrator</span></div>
+          <a class="logout-btn" href="index.html" aria-label="Sign out"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></svg></a>
+        </div>
+      </div>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="menu-toggle" id="menuToggle" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+          <div class="breadcrumb">
+            <a href="admin-dashboard.html">Administration</a>
+            <span class="sep" aria-hidden="true">/</span>
+            <span class="current">Manage Categories</span>
+          </div>
+        </div>
+        <div class="topbar-right">
+          <button class="icon-btn" aria-label="Notifications"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 7h18s-3 0-3-7"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg><span class="notification-dot"></span></button>
+          <div class="topbar-divider"></div>
+          <div class="topbar-profile">
+            <div class="topbar-profile-info"><span class="topbar-profile-name">Admin Office</span><span class="topbar-profile-role">Administrator</span></div>
+            <div class="avatar" style="background:#3b6fa3;">AD</div>
+          </div>
+        </div>
+      </header>
+
+      <main class="content">
+        <div class="page-header">
+          <div>
+            <h1 class="page-header-title">Manage Service Categories</h1>
+            <p class="page-header-subtitle">Define and organize the categories available when submitting service requests.</p>
+          </div>
+          <div class="page-header-actions">
+            <button class="btn btn-primary" data-modal-open="addCategoryModal"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Add Category</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">Service Categories</h2>
+              <p class="card-subtitle">Categories used to route and organize requests.</p>
+            </div>
+            <div class="card-header-actions">
+              <div class="input-wrap" style="min-width:240px;">
+                <span class="input-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></span>
+                <input class="form-control has-icon-left" type="text" data-table-search="categoriesTable" placeholder="Search categories..." style="min-height:40px;">
+              </div>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table class="table" id="categoriesTable">
+              <thead>
+                <tr>
+                  <th>Category Name</th>
+                  <th>Description</th>
+                  <th>Assigned Team</th>
+                  <th>Requests</th>
+                  <th>Status</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><div style="display:flex;align-items:center;gap:12px;"><div class="stat-icon blue" style="width:36px;height:36px;border-radius:10px;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="18" height="18"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/></svg></div><span class="cell-primary">IT Support</span></div></td>
+                  <td>Computer, network, software, and account issues</td>
+                  <td>IT Support Team</td>
+                  <td>96</td>
+                  <td><span class="badge badge-active"><span class="dot"></span>Active</span></td>
+                  <td><div class="table-actions"><button class="btn-ghost small" data-modal-open="editCategoryModal">Edit</button></div></td>
+                </tr>
+                <tr>
+                  <td><div style="display:flex;align-items:center;gap:12px;"><div class="stat-icon green" style="width:36px;height:36px;border-radius:10px;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="18" height="18"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.8 7.8l-6.1 6.1a2.1 2.1 0 1 1-3-3l6.1-6.1a6 6 0 0 1 7.8-7.8z"/></svg></div><span class="cell-primary">Maintenance</span></div></td>
+                  <td>Repairs for furniture, doors, windows, and fixtures</td>
+                  <td>Maintenance Team</td>
+                  <td>68</td>
+                  <td><span class="badge badge-active"><span class="dot"></span>Active</span></td>
+                  <td><div class="table-actions"><button class="btn-ghost small" data-modal-open="editCategoryModal">Edit</button></div></td>
+                </tr>
+                <tr>
+                  <td><div style="display:flex;align-items:center;gap:12px;"><div class="stat-icon amber" style="width:36px;height:36px;border-radius:10px;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="18" height="18"><path d="M3 21h18"/><path d="M9 8h1"/><path d="M9 12h1"/><path d="M9 16h1"/><path d="M14 8h1"/><path d="M14 12h1"/><path d="M14 16h1"/><path d="M5 21V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16"/></svg></div><span class="cell-primary">Facilities</span></div></td>
+                  <td>Building infrastructure, HVAC, and general facilities</td>
+                  <td>Facilities Team</td>
+                  <td>54</td>
+                  <td><span class="badge badge-active"><span class="dot"></span>Active</span></td>
+                  <td><div class="table-actions"><button class="btn-ghost small" data-modal-open="editCategoryModal">Edit</button></div></td>
+                </tr>
+                <tr>
+                  <td><div style="display:flex;align-items:center;gap:12px;"><div class="stat-icon red" style="width:36px;height:36px;border-radius:10px;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="18" height="18"><path d="M13 2L3 14h9l-1 8 10-12h-9z"/></svg></div><span class="cell-primary">Electrical</span></div></td>
+                  <td>Power outages, lighting, outlets, and electrical hazards</td>
+                  <td>Electrical Team</td>
+                  <td>31</td>
+                  <td><span class="badge badge-active"><span class="dot"></span>Active</span></td>
+                  <td><div class="table-actions"><button class="btn-ghost small" data-modal-open="editCategoryModal">Edit</button></div></td>
+                </tr>
+                <tr>
+                  <td><div style="display:flex;align-items:center;gap:12px;"><div class="stat-icon slate" style="width:36px;height:36px;border-radius:10px;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="18" height="18"><path d="M12 2v6"/><path d="M12 22v-6"/><path d="M4.93 10.93l4.24 4.24"/><path d="M14.83 8.83l4.24-4.24"/><path d="M2 12h6"/><path d="M22 12h-6"/><path d="M4.93 13.07l4.24-4.24"/><path d="M14.83 15.17l4.24 4.24"/></svg></div><span class="cell-primary">Plumbing</span></div></td>
+                  <td>Leaks, blocked drains, and water supply issues</td>
+                  <td>Maintenance Team</td>
+                  <td>18</td>
+                  <td><span class="badge badge-active"><span class="dot"></span>Active</span></td>
+                  <td><div class="table-actions"><button class="btn-ghost small" data-modal-open="editCategoryModal">Edit</button></div></td>
+                </tr>
+                <tr>
+                  <td><div style="display:flex;align-items:center;gap:12px;"><div class="stat-icon blue" style="width:36px;height:36px;border-radius:10px;background:#f3f0fa;color:#6a5aa8;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="18" height="18"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg></div><span class="cell-primary">Administrative</span></div></td>
+                  <td>ID cards, access requests, and general admin support</td>
+                  <td>Administration Office</td>
+                  <td>35</td>
+                  <td><span class="badge badge-active"><span class="dot"></span>Active</span></td>
+                  <td><div class="table-actions"><button class="btn-ghost small" data-modal-open="editCategoryModal">Edit</button></div></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- Add Category Modal -->
+  <div class="modal" id="addCategoryModal" aria-hidden="true">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <div>
+          <h3 class="modal-title">Add Category</h3>
+          <p class="modal-subtitle">Create a new service request category.</p>
+        </div>
+        <button class="btn-icon" data-modal-close aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+      </div>
+      <div class="modal-body">
+        <form id="addCategoryForm" data-demo-form data-success-message="Category created successfully (demo).">
+          <div class="form-group"><label class="form-label" for="catName">Category Name <span class="req">*</span></label><input class="form-control" id="catName" required placeholder="e.g. Cleaning Services"><div class="form-error">Category name is required.</div></div>
+          <div class="form-group"><label class="form-label" for="catDesc">Description <span class="req">*</span></label><textarea class="form-control" id="catDesc" rows="3" required placeholder="Describe what this category covers"></textarea><div class="form-error">Description is required.</div></div>
+          <div class="form-row">
+            <div class="form-group"><label class="form-label" for="catTeam">Assigned Team <span class="req">*</span></label><select class="form-control" id="catTeam" required><option value="">Select team</option><option>IT Support Team</option><option>Maintenance Team</option><option>Facilities Team</option><option>Electrical Team</option><option>Administration Office</option></select><div class="form-error">Please select a team.</div></div>
+            <div class="form-group"><label class="form-label" for="catStatus">Status</label><select class="form-control" id="catStatus"><option selected>Active</option><option>Inactive</option></select></div>
+          </div>
+          <div class="alert alert-success" data-form-feedback style="display:none; margin-top:8px;"></div>
+        </form>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-outline" data-modal-close>Cancel</button>
+        <button class="btn btn-primary" form="addCategoryForm" type="submit">Save Category</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Edit Category Modal -->
+  <div class="modal" id="editCategoryModal" aria-hidden="true">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <div>
+          <h3 class="modal-title">Edit Category</h3>
+          <p class="modal-subtitle">Update category details and assignment.</p>
+        </div>
+        <button class="btn-icon" data-modal-close aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+      </div>
+      <div class="modal-body">
+        <form id="editCategoryForm" data-demo-form data-success-message="Category updated successfully (demo).">
+          <div class="form-group"><label class="form-label" for="editCatName">Category Name <span class="req">*</span></label><input class="form-control" id="editCatName" required value="IT Support"><div class="form-error">Category name is required.</div></div>
+          <div class="form-group"><label class="form-label" for="editCatDesc">Description <span class="req">*</span></label><textarea class="form-control" id="editCatDesc" rows="3" required>Computer, network, software, and account issues</textarea><div class="form-error">Description is required.</div></div>
+          <div class="form-row">
+            <div class="form-group"><label class="form-label" for="editCatTeam">Assigned Team</label><select class="form-control" id="editCatTeam"><option selected>IT Support Team</option><option>Maintenance Team</option><option>Facilities Team</option><option>Electrical Team</option><option>Administration Office</option></select></div>
+            <div class="form-group"><label class="form-label" for="editCatStatus">Status</label><select class="form-control" id="editCatStatus"><option selected>Active</option><option>Inactive</option></select></div>
+          </div>
+          <div class="alert alert-success" data-form-feedback style="display:none; margin-top:8px;"></div>
+        </form>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-outline" data-modal-close>Cancel</button>
+        <button class="btn btn-primary" form="editCategoryForm" type="submit">Save Changes</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
